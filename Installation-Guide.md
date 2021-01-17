@@ -27,4 +27,4 @@ This is the same installation as regular mods, just put it in `Documents/Teardow
 ![](https://sharex.geeksmod.net/thomasims/AnchoredAustrianpinscher.png)
 
 ### 6. Enjoy!
-If you have any issues following these steps, you can contact me on discord (Thomasims#1024).
+If you encounter any issue during installation please refer to https://github.com/Thomasims/TeardownUMF/wiki/Common-Issues.
